@@ -11,7 +11,7 @@ int main(void)
 
     /*
      * Ask the kernel for a network endpoint.
-     * AF_NET means IPv4, SOCK_STREAM means TCP.
+     * AF_INET means IPv4, SOCK_STREAM means TCP.
      * We get back a file descriptor, an int that
      * Unix lets us treat like an open file.
      */
